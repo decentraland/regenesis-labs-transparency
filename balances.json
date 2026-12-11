@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T15:10:56.493Z",
+  "timestamp": "2026-12-11T15:10:46.150Z",
   "wallets": [
     {
       "address": "0x5613eC65db405FD33613c3620AA8B15BBC888E4B",
@@ -10,39 +10,39 @@
           "address": "native",
           "balance": "2770849479654817597",
           "balanceFormatted": "2.770849479654817597",
-          "usdPrice": 1452.08,
-          "usdValue": 4023.5
+          "usdPrice": 1418.22,
+          "usdValue": 3929.67
         },
         {
           "symbol": "USDC",
           "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
           "balance": "63628589866",
           "balanceFormatted": "63628.589866",
-          "usdPrice": 0.999755,
-          "usdValue": 63613
+          "usdPrice": 0.999785,
+          "usdValue": 63614.91
         },
         {
           "symbol": "MANA",
           "address": "0x0F5D2fB29fb7d3CFeE444a200298f468908cC942",
           "balance": "1210350098516846856813593",
           "balanceFormatted": "1210350.098516846856813593",
-          "usdPrice": 0.050485,
-          "usdValue": 61104.52
+          "usdPrice": 0.04991045,
+          "usdValue": 60409.12
         },
         {
           "symbol": "MORPHO",
           "address": "0x58D97B57BB95320F9a05dC918Aef65434969c2B2",
           "balance": "228077172134416782863",
           "balanceFormatted": "228.077172134416782863",
-          "usdPrice": 1.29,
-          "usdValue": 294.22
+          "usdPrice": 1.26,
+          "usdValue": 287.38
         }
       ],
       "defi": {
         "morpho": [],
         "merklRewards": []
       },
-      "totalUsdValue": 129035.24
+      "totalUsdValue": 128241.08
     },
     {
       "address": "0x93accd5b8aee795c6efcfdedfe4a292e59e00e84",
@@ -53,7 +53,7 @@
           "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
           "balance": "450",
           "balanceFormatted": "0.00045",
-          "usdPrice": 0.999755,
+          "usdPrice": 0.999785,
           "usdValue": 0
         },
         {
@@ -61,8 +61,8 @@
           "address": "0x0F5D2fB29fb7d3CFeE444a200298f468908cC942",
           "balance": "10738209000000000000000024",
           "balanceFormatted": "10738209.000000000000000024",
-          "usdPrice": 0.050485,
-          "usdValue": 542118.48
+          "usdPrice": 0.04991045,
+          "usdValue": 535948.84
         }
       ],
       "defi": {
@@ -71,36 +71,43 @@
             "marketId": "0x8c106eedad96553e64287a5a6839c3cc78afa3d0",
             "marketName": "Gauntlet USDC Prime V2",
             "underlyingSymbol": "USDC",
-            "supplyAssets": "279714053631",
-            "supplyAssetsFormatted": "279714.053631",
+            "supplyAssets": "279735953801",
+            "supplyAssetsFormatted": "279735.953801",
             "borrowAssets": "0",
             "borrowAssetsFormatted": "0",
             "collateral": "267543380770103245256483",
             "collateralFormatted": "267543.380770103245256483",
-            "netValue": 279714.053631,
-            "usdValue": 279714.053631
+            "netValue": 279735.953801,
+            "usdValue": 279735.953801
           },
           {
             "marketId": "0xbeeff2c5bf38f90e3482a8b19f12e5a6d2fca757",
             "marketName": "Steakhouse High Yield USDC V2",
             "underlyingSymbol": "USDC",
-            "supplyAssets": "365312455060",
-            "supplyAssetsFormatted": "365312.45506",
+            "supplyAssets": "365362690841",
+            "supplyAssetsFormatted": "365362.690841",
             "borrowAssets": "0",
             "borrowAssetsFormatted": "0",
             "collateral": "343544321829122508646638",
             "collateralFormatted": "343544.321829122508646638",
-            "netValue": 365312.45506,
-            "usdValue": 365312.45506
+            "netValue": 365362.690841,
+            "usdValue": 365362.690841
           }
         ],
         "merklRewards": [
           {
+            "token": "0x808507121B80c02388fAd14726482e061B8da827",
+            "symbol": "PENDLE",
+            "amount": "683316280190696412",
+            "amountFormatted": "0.683316280190696412",
+            "usdValue": 0.62
+          },
+          {
             "token": "0x056B269Eb1f75477a8666ae8C7fE01b64dD55eCc",
             "symbol": "USD3",
-            "amount": "3576751",
-            "amountFormatted": "3.576751",
-            "usdValue": 4.28
+            "amount": "3993916",
+            "amountFormatted": "3.993916",
+            "usdValue": 4.77
           },
           {
             "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
@@ -108,18 +115,11 @@
             "amount": "20050867",
             "amountFormatted": "20.050867",
             "usdValue": 20.05
-          },
-          {
-            "token": "0x808507121B80c02388fAd14726482e061B8da827",
-            "symbol": "PENDLE",
-            "amount": "133929729962851168",
-            "amountFormatted": "0.133929729962851168",
-            "usdValue": 0.13
           }
         ]
       },
-      "totalUsdValue": 1187169.45
+      "totalUsdValue": 1181072.92
     }
   ],
-  "totalPortfolioValue": 1316204.69
+  "totalPortfolioValue": 1309314
 }
